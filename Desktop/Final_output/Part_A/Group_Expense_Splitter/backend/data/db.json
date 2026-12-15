@@ -1,0 +1,45 @@
+{
+  "members": [
+    {
+      "id": "e6d30a11-5f7d-4604-9d0b-6c4ccc138334",
+      "name": "shreya"
+    },
+    {
+      "id": "37df395b-8028-40be-aae5-76a127c9baa3",
+      "name": "Neha"
+    },
+    {
+      "id": "cd962d90-f589-48b2-9c87-ef6b15b3ccf3",
+      "name": "Disha"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "64d8651c-aab4-4bea-b623-7738f4e50d15",
+      "description": "Dinner",
+      "amount": 10000,
+      "amountPaisa": 1000000,
+      "paidBy": "e6d30a11-5f7d-4604-9d0b-6c4ccc138334",
+      "sharedBy": [
+        "e6d30a11-5f7d-4604-9d0b-6c4ccc138334",
+        "37df395b-8028-40be-aae5-76a127c9baa3",
+        "cd962d90-f589-48b2-9c87-ef6b15b3ccf3"
+      ],
+      "shares": [
+        {
+          "memberId": "e6d30a11-5f7d-4604-9d0b-6c4ccc138334",
+          "amount": 333334
+        },
+        {
+          "memberId": "37df395b-8028-40be-aae5-76a127c9baa3",
+          "amount": 333333
+        },
+        {
+          "memberId": "cd962d90-f589-48b2-9c87-ef6b15b3ccf3",
+          "amount": 333333
+        }
+      ],
+      "createdAt": "2026-12-15T05:36:31.611Z"
+    }
+  ]
+}
